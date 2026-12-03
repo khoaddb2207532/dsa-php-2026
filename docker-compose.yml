@@ -1,0 +1,8 @@
+services:
+  php:
+    build: .
+    container_name: dsa-php
+    volumes:
+      - .:/workspace
+    command: sleep infinity
+    tty: true

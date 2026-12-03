@@ -1,0 +1,20 @@
+{
+  "name": "DSA PHP",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "php",
+  "workspaceFolder": "/workspace",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bmewburn.vscode-intelephense-client",
+        "xdebug.php-debug",
+        "formulahendry.code-runner"
+      ],
+      "settings": {
+        "code-runner.executorMap": { "php": "php" },
+        "code-runner.runInTerminal": true,
+        "code-runner.fileDirectoryAsCwd": true
+      }
+    }
+  }
+}
